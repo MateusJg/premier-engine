@@ -1,0 +1,6 @@
+{
+  "name": "PremPredict - ML Match Engine",
+  "description": "Panel interactivo de aprendizaje automático y simulación estadística para predecir probabilidades de ganadores en la Premier League con modelos Poisson, Dixon-Coles, decaimiento exponencial y análisis de ausencias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
